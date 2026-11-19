@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Live particle motion</title>
+  <desc id="desc">Glowing red particles drift and connect around a play button on a dark background.</desc>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="72%">
+      <stop offset="0" stop-color="#241013" />
+      <stop offset="1" stop-color="#0f0f0f" />
+    </radialGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#ff2525" stop-opacity=".35" />
+      <stop offset="1" stop-color="#ff0000" stop-opacity="0" />
+    </radialGradient>
+    <filter id="softGlow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)" />
+  <ellipse cx="600" cy="180" rx="300" ry="150" fill="url(#glow)">
+    <animate attributeName="opacity" values=".45;1;.45" dur="5s" repeatCount="indefinite" />
+  </ellipse>
+  <g fill="none" stroke="#ff3434" stroke-opacity=".26" stroke-width="1">
+    <path d="M100 90 255 145 380 78 500 165 630 72 765 142 900 78 1080 145">
+      <animate attributeName="stroke-opacity" values=".12;.42;.12" dur="6s" repeatCount="indefinite" />
+    </path>
+    <path d="M155 255 300 192 430 280 555 198 710 270 850 190 1010 270">
+      <animate attributeName="stroke-opacity" values=".38;.1;.38" dur="7s" repeatCount="indefinite" />
+    </path>
+    <path d="M255 145 300 192M380 78 430 280M500 165 555 198M630 72 710 270M765 142 850 190M900 78 1010 270" />
+  </g>
+  <g fill="#ff3b3b" filter="url(#softGlow)">
+    <circle cx="100" cy="90" r="3"><animate attributeName="cy" values="90;112;90" dur="5s" repeatCount="indefinite" /></circle>
+    <circle cx="255" cy="145" r="4"><animate attributeName="cy" values="145;125;145" dur="6s" repeatCount="indefinite" /></circle>
+    <circle cx="380" cy="78" r="2.5"><animate attributeName="cy" values="78;98;78" dur="4.5s" repeatCount="indefinite" /></circle>
+    <circle cx="500" cy="165" r="3"><animate attributeName="cy" values="165;148;165" dur="5.5s" repeatCount="indefinite" /></circle>
+    <circle cx="630" cy="72" r="3.5"><animate attributeName="cy" values="72;95;72" dur="6.5s" repeatCount="indefinite" /></circle>
+    <circle cx="765" cy="142" r="2.5"><animate attributeName="cy" values="142;165;142" dur="5s" repeatCount="indefinite" /></circle>
+    <circle cx="900" cy="78" r="3"><animate attributeName="cy" values="78;100;78" dur="4s" repeatCount="indefinite" /></circle>
+    <circle cx="1080" cy="145" r="4"><animate attributeName="cy" values="145;124;145" dur="6s" repeatCount="indefinite" /></circle>
+    <circle cx="155" cy="255" r="2.5"><animate attributeName="cy" values="255;235;255" dur="5.5s" repeatCount="indefinite" /></circle>
+    <circle cx="300" cy="192" r="3.5"><animate attributeName="cy" values="192;215;192" dur="4.5s" repeatCount="indefinite" /></circle>
+    <circle cx="430" cy="280" r="3"><animate attributeName="cy" values="280;258;280" dur="6s" repeatCount="indefinite" /></circle>
+    <circle cx="555" cy="198" r="2.5"><animate attributeName="cy" values="198;220;198" dur="5s" repeatCount="indefinite" /></circle>
+    <circle cx="710" cy="270" r="4"><animate attributeName="cy" values="270;248;270" dur="6.5s" repeatCount="indefinite" /></circle>
+    <circle cx="850" cy="190" r="3"><animate attributeName="cy" values="190;212;190" dur="4s" repeatCount="indefinite" /></circle>
+    <circle cx="1010" cy="270" r="3.5"><animate attributeName="cy" values="270;248;270" dur="5.5s" repeatCount="indefinite" /></circle>
+  </g>
+  <g transform="translate(600 180)" fill="none" stroke="#ff0000" stroke-opacity=".22">
+    <circle r="76" stroke-dasharray="3 12">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite" />
+    </circle>
+    <circle r="98" stroke-dasharray="2 16" stroke-opacity=".14">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="38s" repeatCount="indefinite" />
+    </circle>
+  </g>
+  <g transform="translate(600 180)">
+    <circle r="48" fill="#ff0000" fill-opacity=".08" stroke="#ff3b3b" stroke-opacity=".48">
+      <animate attributeName="r" values="46;50;46" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <path d="M-12 -20 22 0 -12 20Z" fill="#ff4242" filter="url(#softGlow)">
+      <animateTransform attributeName="transform" type="rotate" values="-2;2;-2" dur="4s" repeatCount="indefinite" />
+    </path>
+  </g>
+  <text x="600" y="326" fill="#ffffff" fill-opacity=".72" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" letter-spacing="4" text-anchor="middle">LIVE MOTION  ·  PARTICLE QUALITY MONITOR</text>
+</svg>
